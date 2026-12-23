@@ -10,12 +10,11 @@ Use it on your own risk. I'm not responsible for anything!
 
 
 
-## Known bugs
-- more than I'd like ...
+
 
 
 ## Credits
-- Made with CTRLR 5.3.201 (uses JUCE)
+- Made with CTRLR 5.3.201 (uses JUCE) Should work with CtrlrX
 - The standard rotary knob is made by [Joe Beuckman](https://github.com/jbeuckm) (MPX100), many thanks for his permission.
 
 ## License
