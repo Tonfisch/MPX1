@@ -5,7 +5,8 @@ This is for Firmware Version 1.1
 
 Use it on your own risk. I'm not responsible for anything!
 
-<img width="1225" height="1096" alt="grafik" src="https://github.com/user-attachments/assets/e4f839c5-92d3-4add-8081-6d906142ff49" />
+<img width="1227" height="599" alt="grafik" src="https://github.com/user-attachments/assets/50f62222-c3f8-414e-aa5f-486368e0f913" />
+
 
 
 
